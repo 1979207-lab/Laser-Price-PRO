@@ -1,0 +1,5 @@
+{
+  "name":"Price Hunter","short_name":"Price Hunter","start_url":"./","scope":"./",
+  "display":"standalone","background_color":"#0b0e15","theme_color":"#10131c",
+  "lang":"ru","description":"Список товаров и отслеживание цен"
+}
